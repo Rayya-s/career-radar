@@ -262,6 +262,8 @@ async function fetchData() {
     state.users = body.data?.users || [];
     state.sources = body.data?.sources || [];
 
+    setLoading(false);
+
     populateUserFilter();
     renderPipelineTabs();
     renderJobList();
