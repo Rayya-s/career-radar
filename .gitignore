@@ -1,0 +1,7 @@
+.env
+vps-engine/.env
+.venv/
+vps-engine/.venv/
+**/__pycache__/
+*.db
+frontend-dashboard-backup/

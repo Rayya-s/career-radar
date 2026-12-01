@@ -1,0 +1,15 @@
+[Unit]
+Description=Career Radar Job Intelligence Bot
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/career-radar
+ExecStart=/home/ubuntu/career-radar/.venv/bin/python main.py
+Restart=always
+RestartSec=15
+MemoryMax=150M
+
+[Install]
+WantedBy=multi-user.target
